@@ -1,0 +1,16 @@
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+tensorflow
+opencv-python
+Pillow
+fastapi
+uvicorn
+streamlit
+pytest
+joblib
+python-multipart
+requests
+jupyter
