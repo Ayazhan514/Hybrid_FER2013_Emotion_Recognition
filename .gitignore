@@ -1,37 +1,34 @@
+@"
+
 # Virtual environment
 .venv/
 venv/
 
-# Python
+# Python cache
 __pycache__/
-*.pyc
-*.pyo
+*.py[cod]
+
+# Pytest
+.pytest_cache/
+
+# Processed datasets
+data/processed/
 
 # Jupyter
 .ipynb_checkpoints/
 
 # IDE
 .vscode/
+"@ | Add-Content .gitignore
+# FER2013 datasets
+data/raw/
+data/processed/
 
-# Operating system
-.DS_Store
-Thumbs.db
-
-# Model files
+# Trained models
 models/*.keras
 models/*.h5
 models/*.joblib
 
-# Dataset
-data/raw/*
-data/processed/*
-
-# Logs
+# Application logs
 logs/*.log
 logs/*.db
-
-# Environment variables
-.env
-
-# Cache
-.pytest_cache/

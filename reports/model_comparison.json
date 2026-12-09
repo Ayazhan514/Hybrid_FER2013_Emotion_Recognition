@@ -1,0 +1,26 @@
+[
+    {
+        "model": "basic_cnn",
+        "best_epoch": 12,
+        "validation_accuracy": 0.4706465196928412,
+        "validation_macro_f1": 0.42944152418982806,
+        "best_validation_loss": 1.423032522201538,
+        "saved_model": "models\\basic_cnn.keras"
+    },
+    {
+        "model": "deep_cnn",
+        "best_epoch": 14,
+        "validation_accuracy": 0.509041367351994,
+        "validation_macro_f1": 0.46117727876171505,
+        "best_validation_loss": 1.3017520904541016,
+        "saved_model": "models\\deep_cnn.keras"
+    },
+    {
+        "model": "regularized_cnn",
+        "best_epoch": 15,
+        "validation_accuracy": 0.5095367847411444,
+        "validation_macro_f1": 0.44605836490896106,
+        "best_validation_loss": 1.2776085138320923,
+        "saved_model": "models\\regularized_cnn.keras"
+    }
+]
